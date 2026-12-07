@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dinr0.github.io/meme-coin-glossary/sitemap.xml
